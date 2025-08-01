@@ -178,22 +178,22 @@ function injectStyles() {
       height: 1px !important;
       border: none !important;
       background-color: #e0e0e0 !important;
-      margin: 30px 0 !important;
+      margin: 40px 0 !important; /* 增加了上下边距从30px到40px */
       position: relative !important;
     }
     
     hr::after {
-      content: '◆' !important;
+      content: '❖' !important; /* 更改为更精美的小图案 */
       position: absolute !important;
       top: 50% !important;
       left: 50% !important;
       transform: translate(-50%, -50%) !important;
       background-color: #fff !important;
-      padding: 0 15px !important;
-      color: #666 !important; /* 调深了颜色 */
-      font-size: 14px !important; /* 增大了字号 */
-      font-weight: bold !important; /* 加粗显示 */
-      text-shadow: 0 0 1px rgba(0,0,0,0.2) !important; /* 添加轻微阴影提升辨识度 */
+      padding: 0 20px !important; /* 增加左右内边距 */
+      color: #555 !important; /* 调整颜色 */
+      font-size: 16px !important; /* 增大字号 */
+      font-weight: bold !important;
+      text-shadow: 0 0 2px rgba(0,0,0,0.1) !important; /* 增强阴影效果 */
     }
     
     /* 移除所有代码块相关的换行样式，因为已在sidepanel.js中内联处理 */
@@ -375,11 +375,11 @@ function applyInlineStyles(rootElement) {
   const hrs = rootElement.querySelectorAll('hr');
   hrs.forEach(hr => {
     // 创建一个简单的分割线
-    const hrElement = document.createElement('div');
-    hrElement.setAttribute('style', 'height: 1px; background-color: #e8e8e8; margin: 24px 0; border: none;');
+    const hrContainer = document.createElement('div');
+    hrContainer.setAttribute('style', 'height: 1px; background-color: #e0e0e0; margin: 40px 0; border: none;');
     
     // 替换原始hr元素
-    hr.parentNode.replaceChild(hrElement, hr);
+    hr.parentNode.replaceChild(hrContainer, hr);
   });
   
   // 处理链接
