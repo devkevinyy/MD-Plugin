@@ -46,7 +46,7 @@ chrome.runtime.onMessage.addListener((message, sender, sendResponse) => {
   if (message.action === "replaceContent") {
     try {
       // 使用提供的XPath定位编辑器区域
-      const xpath = "/html/body/div[2]/div/div/div/div[2]/div/div/div[1]/div[3]/div/div[1]/div[3]/div/div/div/div[13]/div[7]/div[2]/div/div[2]/div/div/div/div";
+      const xpath = "/html/body/div[2]/div/div/div/div/div[4]/div/div/div[1]/div[3]/div/div[1]/div[3]/div/div/div/div[13]/div[7]/div[2]/div/div[2]/div/div/div/div";
       const editorElement = getElementByXPath(xpath);
       
       console.log('编辑器元素:', editorElement);
